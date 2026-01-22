@@ -1,0 +1,144 @@
+:root {
+  --background: #1a1a1a;
+  --suface: #2d2d2d;
+  --primary: #646cff;
+  --text:#ffffff;
+  --text-secondary: #888888;
+  --success: #4caf50;
+  --warning: #ff9800;
+  --error:#f44336;
+  --info:#2196f3;
+}
+
+
+
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ; 
+  
+
+}
+
+body {
+  background-color: var(--background);
+  text-align: center;
+}
+
+
+header h1 {
+  padding-top: 80px;
+  font-size: 2.2em;
+  line-height: 1.1;
+  color: var(--primary) ;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header p {
+  margin-top: 18px;
+  color: var(--text-secondary);
+}
+
+.app {
+  height: 100vh;
+  width: 100%;
+  color: var(--text);
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.queue-form-div , .queue-display {
+  height: 280px;
+  background-color: var(--suface);
+  border-radius: 10px;
+}
+
+.queue-form-div {
+   width: 300px;
+}
+
+.queue-display {
+  width: 900px;
+  overflow: hidden;
+  overflow-y: scroll;
+}
+
+.form-group input , .form-group select , .queue-form-div button {
+  width: 250px;
+  margin-bottom: 20px;
+  height: 3em;
+  border-radius: 5px;
+  border: 1px solid;
+}
+
+.queue-form-div button {
+  margin-top: 15px;
+  background-color:var(--primary);
+  color: var(--text);
+  border: none;
+}
+
+.queue-form-div button:hover {
+  border: 2px solid black;
+}
+
+form h2 {
+  color: var(--primary);
+  margin-top: 25px ;
+  margin-bottom: 23px;
+}
+
+
+.queue-list{
+  width: 100%;
+  height: 90%;
+}
+
+.queue-item {
+  background-color: var(--background);
+  width: 95%;
+  height: 100px;
+  border-radius: 10px;
+  margin-top: 20px;
+  text-align: start;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.queue-item div {
+  color: var(--text);
+}
+
+.complete-btn , .serve-btn , .remove-btn {
+  border: none;
+  color: var(--text);
+  font-weight: bold;
+  width: 6em;
+  height: 35px;
+  border-radius: 2px;
+}
+
+.complete-btn:hover , .serve-btn:hover , .remove-btn:hover {
+  border: 1px solid black;
+}
+
+.complete-btn {
+  background-color: var(--info);
+  margin-left: 500px;
+}
+
+.serve-btn {
+  background-color: var(--success);
+  margin-left: 500px;
+}
+
+.remove-btn {
+  background-color: var(--error);
+}
